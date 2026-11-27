@@ -1,0 +1,10 @@
+kind: Pod
+apiVersion: v1
+metadata:
+  name: httpd
+spec:
+  containers:
+    - name: c00
+      image: httpd:alpine
+      ports:
+       - containerPort: 80

@@ -1,0 +1,14 @@
+kind: Pod
+apiVersion: v1
+metadata:
+  name: environments
+spec:
+  containers:
+    - name: c00
+      image: ubuntu
+      command: ["/bin/bash", "-c", "while true; do echo SHIVA SHIVA SHIVA; sleep 11 ; done"]
+      env:                                  
+      - name: ORG
+        value: U2
+      - name: SESSION
+        value: PODS

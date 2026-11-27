@@ -1,0 +1,12 @@
+kind: Pod
+apiVersion: v1
+metadata:
+  name: labelspod
+  labels:                                                  
+    myname: aditya
+    myorg: U2
+spec:
+    containers:
+       - name: c00
+         image: ubuntu
+         command: ["/bin/bash", "-c", "while true; do echo SHIVA SHIVA SHIVA; sleep 5 ; done"]
